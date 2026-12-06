@@ -3,7 +3,7 @@
  "alertas": [
   {
    "titulo": "📈 Récord del año (hasta entonces)",
-   "texto": "372 sanciones, $146.9M y 172 entidades: el mes más grande de 2026 hasta ese momento, superado sólo por octubre.",
+   "texto": "371 sanciones, $146.0M y 172 entidades: el mes más grande de 2026 hasta ese momento, superado sólo por octubre.",
    "color": "#ff8361"
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "titulo": "3. Revelación al mercado",
-   "texto": "Emisoras: 9 sanciones por omitir difundir información relevante ($8.4M). Protocolo de eventos relevantes con plazos."
+   "texto": "Emisoras: 8 sanciones por omitir difundir información relevante ($7.5M). Protocolo de eventos relevantes con plazos."
   }
  ]
 }

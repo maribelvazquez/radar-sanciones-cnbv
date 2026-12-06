@@ -9,13 +9,13 @@
   "id": "2026-02",
   "nombre": "Febrero 2026",
   "fechaPublicacion": "16 de febrero de 2026",
-  "registros": 190
+  "registros": 189
  },
  {
   "id": "2026-03",
   "nombre": "Marzo 2026",
   "fechaPublicacion": "17 de marzo de 2026",
-  "registros": 123
+  "registros": 120
  },
  {
   "id": "2026-04",
@@ -45,18 +45,24 @@
   "id": "2026-08",
   "nombre": "Agosto 2026",
   "fechaPublicacion": "17 de agosto de 2026",
-  "registros": 255
+  "registros": 246
  },
  {
   "id": "2026-09",
   "nombre": "Septiembre 2026",
   "fechaPublicacion": "17 de septiembre de 2026",
-  "registros": 372
+  "registros": 371
  },
  {
   "id": "2026-10",
   "nombre": "Octubre 2026",
   "fechaPublicacion": "15 de octubre de 2026",
-  "registros": 399
+  "registros": 388
+ },
+ {
+  "id": "2026-11",
+  "nombre": "Noviembre 2026",
+  "fechaPublicacion": "17 de noviembre de 2026",
+  "registros": 280
  }
 ]

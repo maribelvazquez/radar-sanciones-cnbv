@@ -1790,16 +1790,6 @@
   "fechaImposicion": "2026-07-15"
  },
  {
-  "id": 62728,
-  "mes": "2026-08",
-  "entidad": "FIDEICOMISO DE FOMENTO MINERO",
-  "subsector": "Fideicomisos públicos de fomento económico financiero",
-  "tipo": "Multa",
-  "monto": 217140,
-  "conducta": "LIC - No cumplir con las disposiciones de carácter general aplicables (Fideicomisos Públicos de Fomento Económico Financiero)",
-  "fechaImposicion": "2026-07-15"
- },
- {
   "id": 62729,
   "mes": "2026-08",
   "entidad": "CAJA SOLIDARIA SIERRA DE SAN JUAN, S.C. DE A.P. DE R.L. DE C.V.",
@@ -2358,86 +2348,6 @@
   "monto": 38488,
   "conducta": "LGOAAC - Omitió documentar un expediente de crédito",
   "fechaImposicion": "2026-07-28"
- },
- {
-  "id": 62785,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 518700,
-  "conducta": "LFI - Omitió notificar a las asociaciones correspondientes la revocación de poderes a sus promotores",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62786,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 3112200,
-  "conducta": "LFI - No cumplir con las obligaciones relativas a la administración de activos",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62787,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 518700,
-  "conducta": "LFI - Deficiencias en materia de prevención de riesgos",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62788,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 518700,
-  "conducta": "LFI - Deficiencias en materia de prevención de riesgos",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62789,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 2074800,
-  "conducta": "LFI - No proporcionar información relativa a eventos relevantes",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62790,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 542850,
-  "conducta": "LFI - La persona responsable de supervisar el cumplimiento de las Disposiciones aplicables omitió dar cumplimiento a las funciones mínimas por conservación de soporte documental",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62791,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 518700,
-  "conducta": "LFI - Deficiencias en el Manual de operación y funcionamiento y/o Manual de conducta de esa Sociedad",
-  "fechaImposicion": "2026-07-29"
- },
- {
-  "id": 62792,
-  "mes": "2026-08",
-  "entidad": "MONEX OPERADORA DE FONDOS, S.A. DE C.V., MONEX GRUPO FINANCIERO",
-  "subsector": "Sociedades distribuidoras integrales de acciones de sociedades de inversión",
-  "tipo": "Multa",
-  "monto": 518700,
-  "conducta": "LFI - Omitió presentar información a la CNBV con las condiciones y demás características establecidas",
-  "fechaImposicion": "2026-07-29"
  },
  {
   "id": 62793,

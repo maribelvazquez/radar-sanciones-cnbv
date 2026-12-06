@@ -170,16 +170,6 @@
   "fechaImposicion": "2026-09-07"
  },
  {
-  "id": 63193,
-  "mes": "2026-10",
-  "entidad": "TRAFALGAR PAY, S.A. DE C.V.",
-  "subsector": "Transmisores de dinero",
-  "tipo": "Multa",
-  "monto": 226280,
-  "conducta": "LGOAAC - Deficiencias en el funcionamiento del área de cumplimiento en la materia",
-  "fechaImposicion": "2026-09-07"
- },
- {
   "id": 63194,
   "mes": "2026-10",
   "entidad": "WAIKERI TRANSMONEY, S. DE R.L. DE C.V.",
@@ -2268,106 +2258,6 @@
   "monto": 896200,
   "conducta": "LIC - Registros contables incorrectos",
   "fechaImposicion": "2026-09-29"
- },
- {
-  "id": 63403,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 2688600,
-  "conducta": "LIC - No cumplir con las obligaciones relativas a la calificación de cartera y reservas preventivas",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63404,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 268860,
-  "conducta": "LIC - Observancia del Régimen Regulatorio y Disposiciones Prudenciales",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63405,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 2688600,
-  "conducta": "LIC - No cumplir con las obligaciones relativas a la calificación de cartera y reservas preventivas",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63406,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 2688600,
-  "conducta": "LIC - No cumplir con las obligaciones relativas a la calificación de cartera y reservas preventivas",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63407,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 2688600,
-  "conducta": "LIC - No cumplir con las obligaciones relativas a la calificación de cartera y reservas preventivas",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63408,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 2688600,
-  "conducta": "LIC - Incumplir con los requerimientos de capital-ICAP",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63409,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 268860,
-  "conducta": "LIC - Observancia del Régimen Regulatorio y Disposiciones Prudenciales",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63410,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 268860,
-  "conducta": "LIC - Observancia del Régimen Regulatorio y Disposiciones Prudenciales",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63411,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 179240,
-  "conducta": "LIC - Omitió recabar los datos relativos a la identificación y domicilio de sus clientes",
-  "fechaImposicion": "2026-09-17"
- },
- {
-  "id": 63412,
-  "mes": "2026-10",
-  "entidad": "Banco Azteca, S.A., Institución de Banca Múltiple",
-  "subsector": "Instituciones de banca múltiple",
-  "tipo": "Multa",
-  "monto": 179240,
-  "conducta": "LIC - Registros contables incorrectos",
-  "fechaImposicion": "2026-09-17"
  },
  {
   "id": 63413,

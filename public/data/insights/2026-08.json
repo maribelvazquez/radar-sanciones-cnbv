@@ -3,12 +3,12 @@
  "alertas": [
   {
    "titulo": "🛡️ El área de cumplimiento se encarece",
-   "texto": "15 sanciones por deficiencias del área de cumplimiento en entidades auxiliares suman $11.0M, la conducta más cara del mes. Anticipa el salto de octubre (41).",
+   "texto": "15 sanciones por deficiencias del área de cumplimiento en entidades auxiliares suman $11.0M, la conducta más cara del mes. Anticipa el salto de octubre (40).",
    "color": "#ff8361"
   },
   {
-   "titulo": "📁 Monex Operadora de Fondos encabeza",
-   "texto": "8 sanciones por $8.3M, entre ellas administración de activos ($3.1M) y eventos relevantes ($2.1M). LFI suma 16 sanciones en el mes.",
+   "titulo": "📁 Casas de bolsa: instrucciones sin documentar",
+   "texto": "Casa de Bolsa Banorte encabeza el monto del mes, apenas por encima de Forjadores: 5 sanciones por $6.4M; la más alta, $2.7M, por omitir documentar las instrucciones giradas por sus clientes.",
    "color": "#a663cc"
   },
   {

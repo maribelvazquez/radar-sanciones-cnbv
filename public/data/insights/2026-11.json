@@ -1,0 +1,39 @@
+{
+ "mes": "2026-11",
+ "alertas": [
+  {
+   "titulo": "📉 Un mes más corto, no más tranquilo",
+   "texto": "280 sanciones y $98.7M a 75 entidades: menos de la mitad del monto de octubre ($217.5M). Bajan las olas de reportes (12 contra 48) y de área de cumplimiento (8 contra 40). Son multas impuestas entre el 19 de agosto y el 30 de octubre.",
+   "color": "#393e41"
+  },
+  {
+   "titulo": "🛡️ Consubanco: el PLD en un solo expediente",
+   "texto": "22 sanciones por $9.9M, 21 de ellas en focos PLD: medidas y procedimientos (7), reportes (6), área de cumplimiento (5), análisis de operaciones (2) y conocimiento del cliente (1). Es más de la mitad de lo que noviembre sanciona en PLD ($17.7M). En octubre ya había recibido 9 por $11.5M, sobre todo por proceso crediticio.",
+   "color": "#a663cc"
+  },
+  {
+   "titulo": "🔎 Una sofipo, todo el ciclo",
+   "texto": "Financiera Mexicana para el Desarrollo Rural recibe 13 sanciones por $6.3M, entre ellas: sistemas automatizados de monitoreo (4, $3.4M), identificación y conocimiento del cliente (4), área de cumplimiento (2) y una por no suspender de inmediato operaciones con personas bloqueadas, la única del mes por esa conducta.",
+   "color": "#ff8361"
+  },
+  {
+   "titulo": "🏦 Lo caro es prudencial y de mercado",
+   "texto": "Scotia Fondos encabeza el monto: 7 sanciones por $10.5M, 3 por no informar eventos relevantes ($6.6M). Banamex recibe 2 multas de $2.9M cada una por el coeficiente de cobertura de liquidez, y tres emisoras (Chedraui, Rotoplas y TV Azteca) suman $8.5M por no informar al público cambios en su operación.",
+   "color": "#64c27b"
+  }
+ ],
+ "recomendaciones": [
+  {
+   "titulo": "1. El manual, probado con un caso real",
+   "texto": "Medidas y procedimientos empata con reportes como el foco PLD más sancionado del mes (12 cada uno). Toma un procedimiento del manual y reconstruye una operación real que lo cumpla, con su evidencia."
+  },
+  {
+   "titulo": "2. Personas bloqueadas: suspender en el momento",
+   "texto": "No basta con que el sistema genere la coincidencia. Documenta cada caso y la hora en que se suspendió la operación."
+  },
+  {
+   "titulo": "3. Protocolo de eventos relevantes",
+   "texto": "Fondos y emisoras suman $15.1M del mes por no informar a tiempo al mercado o al público inversionista. Plazos, responsable y acuse de cada aviso."
+  }
+ ]
+}

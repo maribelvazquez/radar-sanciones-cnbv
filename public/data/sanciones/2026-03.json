@@ -520,36 +520,6 @@
   "fechaImposicion": "2026-02-27"
  },
  {
-  "id": 61707,
-  "mes": "2026-03",
-  "entidad": "FIDEICOMISO DE FOMENTO MINERO",
-  "subsector": "Fideicomisos públicos de fomento económico financiero",
-  "tipo": "Multa",
-  "monto": 207480,
-  "conducta": "LIC - No cumplir con las disposiciones de carácter general aplicables (Fideicomisos Públicos de Fomento Económico Financiero)",
-  "fechaImposicion": "2026-02-19"
- },
- {
-  "id": 61708,
-  "mes": "2026-03",
-  "entidad": "FIDEICOMISO DE FOMENTO MINERO",
-  "subsector": "Fideicomisos públicos de fomento económico financiero",
-  "tipo": "Multa",
-  "monto": 217140,
-  "conducta": "LIC - Omitió presentar dento del plazo establecido la información referente a la designación y baja de colaboradores",
-  "fechaImposicion": "2026-01-29"
- },
- {
-  "id": 61709,
-  "mes": "2026-03",
-  "entidad": "FIDEICOMISO DE FOMENTO MINERO",
-  "subsector": "Fideicomisos públicos de fomento económico financiero",
-  "tipo": "Multa",
-  "monto": 217140,
-  "conducta": "LIC - Omitió reconocer dentro del plazo la perdida por la venta de la posición accionaria",
-  "fechaImposicion": "2026-01-29"
- },
- {
   "id": 61710,
   "mes": "2026-03",
   "entidad": "Fondo Especial para Financiamientos Agropecuarios",
